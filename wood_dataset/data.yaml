@@ -1,0 +1,12 @@
+# Wood Log Detection Dataset
+path: /Users/phill/Downloads/wood-vision-detector-desktop-ui 2/wood_dataset  # dataset root dir
+train: images/train  # train images
+val: images/val  # val images  
+test: images/test  # test images
+
+# Classes
+names:
+  0: wood_log
+
+# Number of classes
+nc: 1
